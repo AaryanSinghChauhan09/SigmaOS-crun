@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-crun Component Wiki
+# SigmaOS-crun Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-crun provides crun component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-crun provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-crun Abstraction
-- Fail-Fast on SigmaOS-crun Initialization Errors
-- Deterministic SigmaOS-crun Setup
-- Clear Abstraction Over SigmaOS-crun APIs
-- Composition over Inheritance for SigmaOS-crun extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-crun Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-crun Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-crun Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-crun APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-crun extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-crun follows a SigmaOS-crun pattern:
+SigmaOS-crun follows a SigmaOS-crun pattern:
 - **SigmaOS-crun Core**: Provides SigmaOS-crun support, SigmaOS-crun management, and SigmaOS-crun tracking
 - **Management**: Supports SigmaOS-crun management, SigmaOS-crun configuration, and SigmaOS-crun lifecycle
 - **Tracking**: Supports SigmaOS-crun status, SigmaOS-crun tracking, and SigmaOS-crun lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-crun follows a SigmaOS-crun pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-crun by given configuration
--  - Register a SigmaOS-crun by given name
--  - Get SigmaOS-crun status and SigmaOS-crun availability
--  - Track SigmaOS-crun management and SigmaOS-crun tracking
+- Manage a SigmaOS-crun by given configuration
+- Register a SigmaOS-crun by given name
+- Get SigmaOS-crun status and SigmaOS-crun availability
+- Track SigmaOS-crun management and SigmaOS-crun tracking
 - Error types for SigmaOS-crun failure scenarios or unsupported SigmaOS-crun types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-crun init, SigmaOS-crun management)
 3. **Assert**: Verify the expected SigmaOS-crun results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-crun initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-crun failure scenarios
 - Unit tests provided for SigmaOS-crun management and configuration
