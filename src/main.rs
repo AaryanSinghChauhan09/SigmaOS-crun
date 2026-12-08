@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-crun — OCI runtime manager CLI (crun/runc backend).
 //!
 //! Commands:

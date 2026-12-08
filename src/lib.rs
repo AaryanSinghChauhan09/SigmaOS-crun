@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-crun: OCI runtime manager — bundle spec parsing and
 //! container lifecycle via `crun`/`runc` (whichever is installed).
