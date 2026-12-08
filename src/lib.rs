@@ -388,7 +388,12 @@ impl<'a> Parser<'a> {
                     // copy one UTF-8 char
                     let rest = std::str::from_utf8(&self.b[self.i..])
                         .map_err(|_| io::Error::new(io::ErrorKind::InvalidData, "json: utf8"))?;
-                    let ch = rest.chars().next().unwrap();
+                    let Some(ch) = rest.chars().next() else {
+                        return Err(io::Error::new(
+                            io::ErrorKind::InvalidData,
+                            "json: empty char at eof",
+                        ));
+                    };
                     out.push(ch);
                     self.i += ch.len_utf8();
                 }
