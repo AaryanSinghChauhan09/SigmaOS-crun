@@ -1,6 +1,6 @@
 ---
 name: sigmaos-crun-maintenance
-description: Maintain SigmaOS-crun (system): crun component
+description: "Maintain SigmaOS-crun (system): crun component"
 ---
 
 # SigmaOS-crun Maintenance & Parity Skill
