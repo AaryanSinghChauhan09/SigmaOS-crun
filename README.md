@@ -1,6 +1,6 @@
 # SigmaOS-crun
 
-- **Description:** crun component
+- **Description:** SigmaOS-crun — Virtualization component for SigmaOS, inspired by Debian crun.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~1699 non-empty LOC
 - **Tests:** `tests/` present
