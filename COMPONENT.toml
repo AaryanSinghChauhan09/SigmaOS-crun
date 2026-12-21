@@ -7,7 +7,7 @@ description = "SigmaOS-crun — Virtualization component for SigmaOS, inspired b
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-crun"]
 depends_on = []
 
 [maturity]
