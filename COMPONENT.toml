@@ -3,7 +3,7 @@ name = "SigmaOS-crun"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "crun component"
+description = "SigmaOS-crun — Virtualization component for SigmaOS, inspired by Debian crun."
 upstream = []
 
 [contract]
