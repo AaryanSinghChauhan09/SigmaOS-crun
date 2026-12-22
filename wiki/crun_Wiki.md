@@ -4,7 +4,7 @@ crun component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-crun`
 - **Maturity:** Implemented
 - **Language:** rust
 
