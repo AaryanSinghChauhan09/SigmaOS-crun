@@ -4,7 +4,7 @@ crun component
 
 ## Overview
 
-`SigmaOS-crun` — SigmaOS-crun — Virtualization component for SigmaOS, inspired by Debian crun. It follows the fleet-wide
+`SigmaOS-crun` — Virtualization component for SigmaOS, inspired by Debian crun. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS-crun — Virtualization component for SigmaOS, inspired by Debian crun.
+- **Description:** Virtualization component for SigmaOS, inspired by Debian crun.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-crun` · Version `0.1.0` · Kind `virtualization` · Category `Virtualization`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -3,7 +3,7 @@ name = "SigmaOS-crun"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS-crun — Virtualization component for SigmaOS, inspired by Debian crun."
+description = "Virtualization component for SigmaOS, inspired by Debian crun."
 
 [lib]
 name = "crun"
